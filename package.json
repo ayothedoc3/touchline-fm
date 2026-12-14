@@ -1,0 +1,28 @@
+{
+  "name": "touchline-fm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Early football manager prototype built around a deterministic 22-player match engine with a 3D match view (TypeScript + Three.js).",
+  "license": "MIT",
+  "author": "Ayokunle Ademola-John",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "sim": "vite-node scripts/sim.ts --"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3",
+    "vite-node": "^2.1.8",
+    "vitest": "^2.1.8"
+  }
+}
